@@ -2,7 +2,7 @@
 
 Exploratory testing of [HMS Medico](https://hms-medico-77w5.vercel.app), a hospital management web app, using OpenAI Codex. Done in December 2026 for the Bug Bounty Challenge in **Build with Codex**, organised by GeeksforGeeks.
 
-<img width="1547" height="867" alt="Screenshot 2026-12-13 205510" src="https://github.com/user-attachments/assets/e6e72ef6-b4a8-4cfe-9819-f7f346aa3205" />
+<img width="1547" height="650" alt="Screenshot 2026-12-13 205510" src="https://github.com/user-attachments/assets/e6e72ef6-b4a8-4cfe-9819-f7f346aa3205" />
 
 
 ## What I did
