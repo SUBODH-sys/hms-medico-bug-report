@@ -29,3 +29,7 @@ Full details: [report.md](report.md)
 - Breaking testing into small prompts, one area at a time.
 - Writing steps, expected behaviour and actual behaviour.
 - Reproducing a problem before reporting it.
+
+## License
+Report and prompts: CC BY 4.0. The certificate and third-party
+names and logos are not covered.
